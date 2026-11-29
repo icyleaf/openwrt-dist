@@ -13,7 +13,10 @@ on:
 jobs:
   dist:
     name: Build Openwrt Package
-    runs-on: ubuntu-latest
+    # Keep 24.04: ubuntu-latest switched to 26.04 in Nov 2026, which ships
+    # uutils coreutils. The 23.05/24.10 SDK prereq check only accepts GNU
+    # 'install' and aborts with "Build dependency: Please install GNU 'install'".
+    runs-on: ubuntu-24.04
     strategy:
       fail-fast: false
       max-parallel: 1
