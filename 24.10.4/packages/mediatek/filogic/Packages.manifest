@@ -612,14 +612,14 @@ Depends: libc, luci-base, nikki
 Source: feeds/base/nikki/luci-app-nikki
 SourceName: luci-app-nikki
 Section: luci
-SourceDateEpoch: 1791969088
+SourceDateEpoch: 1794444763
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 61440
 Filename: luci-app-nikki_1.26.2-r1_all.ipk
-Size: 10853
-SHA256sum: 296379b84a66381912094c9fb88d5901a52bd3258105c3787bdd5af36647eac7
+Size: 10854
+SHA256sum: 9b994618db82a3ab336239d4121f71ed9845122131d72b10859286c6d13cabb7
 Description:  LuCI Support for nikki
 
 Package: luci-app-openclash
@@ -715,45 +715,45 @@ SHA256sum: fefb6e319721c6686270fcf9952218583140c5df92ac65e03c19ec213845b5ee
 Description:  Translation for luci-app-mosdns - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-nikki-ru
-Version: 26.287.33088~78e1a75
+Version: 26.316.03163~aaf46bf
 Depends: libc, luci-app-nikki
 Source: feeds/base/nikki/luci-app-nikki
 SourceName: luci-app-nikki
 Section: luci
-SourceDateEpoch: 1791969088
+SourceDateEpoch: 1794444763
 Architecture: all
 Installed-Size: 20480
-Filename: luci-i18n-nikki-ru_26.287.33088~78e1a75_all.ipk
-Size: 5749
-SHA256sum: 2653a189662b95b3d263e55e824cf9c376b67a5cf0988a5d79b18f87b470f692
+Filename: luci-i18n-nikki-ru_26.316.03163~aaf46bf_all.ipk
+Size: 5743
+SHA256sum: 27fe27450e801898ca6b537fb0be24e9fc3113083c0061defe08ff40eeac4197
 Description:  Translation for luci-app-nikki - Русский (Russian)
 
 Package: luci-i18n-nikki-zh-cn
-Version: 26.287.33088~78e1a75
+Version: 26.316.03163~aaf46bf
 Depends: libc, luci-app-nikki
 Source: feeds/base/nikki/luci-app-nikki
 SourceName: luci-app-nikki
 Section: luci
-SourceDateEpoch: 1791969088
+SourceDateEpoch: 1794444763
 Architecture: all
 Installed-Size: 20480
-Filename: luci-i18n-nikki-zh-cn_26.287.33088~78e1a75_all.ipk
-Size: 5262
-SHA256sum: 698e20d33835a1c56ed3347675cd5af4d19c03c32fe0b6d2514b290d66602730
+Filename: luci-i18n-nikki-zh-cn_26.316.03163~aaf46bf_all.ipk
+Size: 5259
+SHA256sum: 79b0225c8575736977fc8e8639c4ba9b3250e457ec7001e44dd4b0c53791ba7b
 Description:  Translation for luci-app-nikki - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-nikki-zh-tw
-Version: 26.287.33088~78e1a75
+Version: 26.316.03163~aaf46bf
 Depends: libc, luci-app-nikki
 Source: feeds/base/nikki/luci-app-nikki
 SourceName: luci-app-nikki
 Section: luci
-SourceDateEpoch: 1791969088
+SourceDateEpoch: 1794444763
 Architecture: all
 Installed-Size: 20480
-Filename: luci-i18n-nikki-zh-tw_26.287.33088~78e1a75_all.ipk
-Size: 5280
-SHA256sum: 150c5533f19933af072d709ffd0f4ed3feedc78d846b45926c9dd1b6da4d702b
+Filename: luci-i18n-nikki-zh-tw_26.316.03163~aaf46bf_all.ipk
+Size: 5282
+SHA256sum: ca45367dea27d707a396e46b15f12ecd6fb315158d685d37491b310a7124b002
 Description:  Translation for luci-app-nikki - 正體中文 (Traditional Chinese)
 
 Package: luci-i18n-tailscale-zh-cn
@@ -822,7 +822,7 @@ Description:  The aim of the mbedtls project is to provide a quality, open-sourc
  CSR generation (gen_key, cert_req)
 
 Package: mihomo-alpha
-Version: 2026.08.16
+Version: 2026.11.11
 Depends: libc, ca-bundle, ip-full, kmod-inet-diag, kmod-tun
 Conflicts: mihomo-meta
 Provides: mihomo
@@ -831,18 +831,18 @@ Source: feeds/base/nikki/mihomo-alpha
 SourceName: mihomo-alpha
 License: GPL3.0+
 Section: net
-SourceDateEpoch: 1791969088
+SourceDateEpoch: 1794444763
 URL: https://wiki.metacubex.one
 Maintainer: Joseph Mory <morytyann@gmail.com>
 Architecture: aarch64_cortex-a53
-Installed-Size: 47134720
-Filename: mihomo-alpha_2026.08.16_aarch64_cortex-a53.ipk
-Size: 17032583
-SHA256sum: d7b50ab36697b3a5a5a1e8b49f36cec6e1218bc9d4131cdbdc329123d039b6f6
+Installed-Size: 57927680
+Filename: mihomo-alpha_2026.11.11_aarch64_cortex-a53.ipk
+Size: 20747287
+SHA256sum: 967480f8494dc2b1c10490fc8582afab8aba54d6e00108dde8ec77d76f41534b
 Description:  A rule based proxy in Go.
 
 Package: mihomo-meta
-Version: 1.19.32
+Version: 1.19.34
 Depends: libc, ca-bundle, ip-full, kmod-inet-diag, kmod-tun
 Conflicts: mihomo-alpha
 Provides: mihomo
@@ -851,14 +851,14 @@ Source: feeds/base/nikki/mihomo-meta
 SourceName: mihomo-meta
 License: GPL3.0+
 Section: net
-SourceDateEpoch: 1791969088
+SourceDateEpoch: 1794444763
 URL: https://wiki.metacubex.one
 Maintainer: Joseph Mory <morytyann@gmail.com>
 Architecture: aarch64_cortex-a53
-Installed-Size: 58030080
-Filename: mihomo-meta_1.19.32_aarch64_cortex-a53.ipk
-Size: 20870057
-SHA256sum: 6f72166f11241a6c678f40c96c77155bd06ba58396d8cf311fbd147812cbd35f
+Installed-Size: 57927680
+Filename: mihomo-meta_1.19.34_aarch64_cortex-a53.ipk
+Size: 20747607
+SHA256sum: aa53ce31d431049623c55e7ebd6f0958e78d2e41f040ccf26f9ac67a6b33e6c2
 Description:  A rule based proxy in Go.
 
 Package: momo
@@ -885,14 +885,14 @@ Source: feeds/base/nikki/nikki
 SourceName: nikki
 License: GPL3.0+
 Section: net
-SourceDateEpoch: 1791969088
+SourceDateEpoch: 1794444763
 URL: https://github.com/nikkinikki-org
 Maintainer: Joseph Mory <morytyann@gmail.com>
 Architecture: aarch64_cortex-a53
 Installed-Size: 307200
 Filename: nikki_2026.10.10-r1_aarch64_cortex-a53.ipk
-Size: 53241
-SHA256sum: 9622383a3f39b980068a4269d01f60b29d1f62c9dc5e5bcc99f8c7d2b9ca96bc
+Size: 53247
+SHA256sum: 7d4a8ac7ac0c66171d0cfe47aca436e2f110927ca17888e52f55d3da3648efe9
 Description:  Transparent Proxy with Mihomo on OpenWrt.
 
 Package: openssl-util
@@ -1308,7 +1308,7 @@ SHA256sum: 8faefeb42590a6edf9166ace89ca4ec9d84586f76ef5b586f3caed55f6b8ae27
 Description:  V2ray geo/ip data unpack tools
 
 Package: v2ray-geoip
-Version: 2026.11.09-r1
+Version: 2026.11.29-r1
 Depends: libc
 Source: feeds/base/v2ray-geodata
 SourceName: v2ray-geodata
@@ -1320,13 +1320,13 @@ URL: https://www.v2fly.org
 Maintainer: sbwml <admin@cooluc.com>
 Architecture: all
 Installed-Size: 143360
-Filename: v2ray-geoip_2026.11.09-r1_all.ipk
-Size: 32132
-SHA256sum: 48ae892cc1d9f1a0d8fa9fe66e02dac2b72e4fb3e422b7499822e1b2cd4a70a3
+Filename: v2ray-geoip_2026.11.29-r1_all.ipk
+Size: 32252
+SHA256sum: 46be15da596e39465a4857bf72d4bcf7741564c6cd87ea2b229c663cd04d6fa6
 Description:  GeoIP List for V2Ray
 
 Package: v2ray-geosite
-Version: 2026.11.09-r1
+Version: 2026.11.29-r1
 Depends: libc
 Source: feeds/base/v2ray-geodata
 SourceName: v2ray-geodata
@@ -1337,10 +1337,10 @@ SourceDateEpoch: 1737793858
 URL: https://www.v2fly.org
 Maintainer: sbwml <admin@cooluc.com>
 Architecture: all
-Installed-Size: 11448320
-Filename: v2ray-geosite_2026.11.09-r1_all.ipk
-Size: 3753229
-SHA256sum: 57a36525665ba4d4eb3df8690b0fc201e430e2edcba73b2146e209cab49f13ff
+Installed-Size: 11591680
+Filename: v2ray-geosite_2026.11.29-r1_all.ipk
+Size: 3803172
+SHA256sum: 555761b98bc35b04cec2a44daa2142c08a372691d04f851f120871ef01c41a50
 Description:  Geosite List for V2Ray
 
 Package: vector
