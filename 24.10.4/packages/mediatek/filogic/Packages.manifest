@@ -837,8 +837,8 @@ Maintainer: Joseph Mory <morytyann@gmail.com>
 Architecture: aarch64_cortex-a53
 Installed-Size: 57927680
 Filename: mihomo-alpha_2026.11.11_aarch64_cortex-a53.ipk
-Size: 20747287
-SHA256sum: 967480f8494dc2b1c10490fc8582afab8aba54d6e00108dde8ec77d76f41534b
+Size: 20747285
+SHA256sum: 3bd96f85dd2b828a3897e24e79d6d017d9219706213948fbbf7489e96d360a07
 Description:  A rule based proxy in Go.
 
 Package: mihomo-meta
@@ -857,8 +857,8 @@ Maintainer: Joseph Mory <morytyann@gmail.com>
 Architecture: aarch64_cortex-a53
 Installed-Size: 57927680
 Filename: mihomo-meta_1.19.34_aarch64_cortex-a53.ipk
-Size: 20747607
-SHA256sum: aa53ce31d431049623c55e7ebd6f0958e78d2e41f040ccf26f9ac67a6b33e6c2
+Size: 20747678
+SHA256sum: accc6e3d1b489e49886cf0c54e6cd1b7bd52a2fd1c2c3ed7def55b52cfc61d96
 Description:  A rule based proxy in Go.
 
 Package: momo
@@ -1308,7 +1308,7 @@ SHA256sum: 8faefeb42590a6edf9166ace89ca4ec9d84586f76ef5b586f3caed55f6b8ae27
 Description:  V2ray geo/ip data unpack tools
 
 Package: v2ray-geoip
-Version: 2026.11.29-r1
+Version: 2026.11.30-r1
 Depends: libc
 Source: feeds/base/v2ray-geodata
 SourceName: v2ray-geodata
@@ -1320,13 +1320,13 @@ URL: https://www.v2fly.org
 Maintainer: sbwml <admin@cooluc.com>
 Architecture: all
 Installed-Size: 143360
-Filename: v2ray-geoip_2026.11.29-r1_all.ipk
-Size: 32252
-SHA256sum: 46be15da596e39465a4857bf72d4bcf7741564c6cd87ea2b229c663cd04d6fa6
+Filename: v2ray-geoip_2026.11.30-r1_all.ipk
+Size: 32254
+SHA256sum: cbbf7fe50735c7f8632753bdb9f676623854842be4e7cde55337e3e251448750
 Description:  GeoIP List for V2Ray
 
 Package: v2ray-geosite
-Version: 2026.11.29-r1
+Version: 2026.11.30-r1
 Depends: libc
 Source: feeds/base/v2ray-geodata
 SourceName: v2ray-geodata
@@ -1337,10 +1337,10 @@ SourceDateEpoch: 1737793858
 URL: https://www.v2fly.org
 Maintainer: sbwml <admin@cooluc.com>
 Architecture: all
-Installed-Size: 11591680
-Filename: v2ray-geosite_2026.11.29-r1_all.ipk
-Size: 3803172
-SHA256sum: 555761b98bc35b04cec2a44daa2142c08a372691d04f851f120871ef01c41a50
+Installed-Size: 11601920
+Filename: v2ray-geosite_2026.11.30-r1_all.ipk
+Size: 3805657
+SHA256sum: e89d427eeed7259f4c8cd29b426ab5e58d7333de88f858be3dddf6c716013cd7
 Description:  Geosite List for V2Ray
 
 Package: vector
