@@ -216,7 +216,7 @@ Description:  Lua is a powerful light-weight programming language designed for e
  This package contains the Lua shared libraries, needed by other programs.
 
 Package: libmbedtls21
-Version: 3.6.7-r1
+Version: 3.6.8-r1
 Depends: libc
 Provides: libmbedtls
 Source: feeds/base/package/libs/mbedtls
@@ -224,15 +224,15 @@ SourceName: mbedtls
 License: GPL-2.0-or-later
 LicenseFiles: LICENSE
 Section: libs
-SourceDateEpoch: 1790922980
+SourceDateEpoch: 1796695786
 URL: https://www.trustedfirmware.org/projects/mbed-tls/
 ABIVersion: 21
 CPE-ID: cpe:/a:arm:mbed_tls
 Architecture: x86_64
 Installed-Size: 696320
-Filename: libmbedtls21_3.6.7-r1_x86_64.ipk
-Size: 312042
-SHA256sum: 6caab152cdb1dec4dde1c5b4a1edc2cad90f7b0c1aa32a5c6f34e2f76c80f19c
+Filename: libmbedtls21_3.6.8-r1_x86_64.ipk
+Size: 315498
+SHA256sum: 9964c80f7b5aecbd47bb21663c55e168170c82b728328c7c8eff1c42065b3e8e
 Description:  The aim of the mbedtls project is to provide a quality, open-source
  cryptographic library written in C and targeted at embedded systems.
  This package contains the mbedtls library.
@@ -823,21 +823,21 @@ SHA256sum: 24c8b71c98e9dd1a0a622d2ff525beae5eb5d2bcca224b343c2fac8fc25d07f0
 Description:  Translation for luci-app-vector - 简体中文 (Simplified Chinese)
 
 Package: mbedtls-util
-Version: 3.6.7-r1
+Version: 3.6.8-r1
 Depends: libc, libmbedtls21
 Source: feeds/base/package/libs/mbedtls
 SourceName: mbedtls
 License: GPL-2.0-or-later
 LicenseFiles: LICENSE
 Section: utils
-SourceDateEpoch: 1790922980
+SourceDateEpoch: 1796695786
 URL: https://www.trustedfirmware.org/projects/mbed-tls/
 CPE-ID: cpe:/a:arm:mbed_tls
 Architecture: x86_64
 Installed-Size: 40960
-Filename: mbedtls-util_3.6.7-r1_x86_64.ipk
-Size: 9035
-SHA256sum: 978fe4646fd10385d4307b3d9de0ef920cec1366323cb02998525a01a9671d2c
+Filename: mbedtls-util_3.6.8-r1_x86_64.ipk
+Size: 9047
+SHA256sum: acb4ce7a407c3c103216b35a3905760154e54b5e5a5b4516e5b4ff909093696c
 Description:  The aim of the mbedtls project is to provide a quality, open-source
  cryptographic library written in C and targeted at embedded systems.
  This package contains mbedtls helper programs for private key and
@@ -859,8 +859,8 @@ Maintainer: Joseph Mory <morytyann@gmail.com>
 Architecture: x86_64
 Installed-Size: 61030400
 Filename: mihomo-alpha_2026.11.11_x86_64.ipk
-Size: 22431767
-SHA256sum: f7f803414c15a3f9d3184fc40bc795b12dd2c63dcfe684fbb102025851f43a43
+Size: 22431788
+SHA256sum: 92d2dc3caf53bf5e319401237900b835641ab83ef0918d80971c1628a2a8ef70
 Description:  A rule based proxy in Go.
 
 Package: mihomo-meta
@@ -879,8 +879,8 @@ Maintainer: Joseph Mory <morytyann@gmail.com>
 Architecture: x86_64
 Installed-Size: 61030400
 Filename: mihomo-meta_1.19.34_x86_64.ipk
-Size: 22435901
-SHA256sum: 0b32a4c55f02e3e75eec3d32300d2629cb4a2176dbedf2bc6250836f695e9818
+Size: 22435948
+SHA256sum: 0744230758a0d0dcd47b384e6b94204e1a57c0e0382571c79415148f25019527
 Description:  A rule based proxy in Go.
 
 Package: momo
@@ -1330,7 +1330,7 @@ SHA256sum: dd460b0b2197593ddb14e85ef047709af2accad61628aeddcf181cba13af6106
 Description:  V2ray geo/ip data unpack tools
 
 Package: v2ray-geoip
-Version: 2026.12.07-r1
+Version: 2026.12.08-r1
 Depends: libc
 Source: feeds/base/v2ray-geodata
 SourceName: v2ray-geodata
@@ -1342,13 +1342,13 @@ URL: https://www.v2fly.org
 Maintainer: sbwml <admin@cooluc.com>
 Architecture: all
 Installed-Size: 81920
-Filename: v2ray-geoip_2026.12.07-r1_all.ipk
-Size: 19451
-SHA256sum: 306fd0b8fe5269660b5ce4263f5b238c956b2aa1f303ecb23a7478de6280818e
+Filename: v2ray-geoip_2026.12.08-r1_all.ipk
+Size: 19447
+SHA256sum: 6195d0ce589c1cffdbd0f5c6838c58ba1f539bb7d2e7c39b54013a8b3a545a02
 Description:  GeoIP List for V2Ray
 
 Package: v2ray-geosite
-Version: 2026.12.07-r1
+Version: 2026.12.08-r1
 Depends: libc
 Source: feeds/base/v2ray-geodata
 SourceName: v2ray-geodata
@@ -1359,10 +1359,10 @@ SourceDateEpoch: 1737793858
 URL: https://www.v2fly.org
 Maintainer: sbwml <admin@cooluc.com>
 Architecture: all
-Installed-Size: 11694080
-Filename: v2ray-geosite_2026.12.07-r1_all.ipk
-Size: 3841898
-SHA256sum: c13df54e6d5efff17a47b05627ca0459b2c745ef833ec8d81ec4ac3d45585a8c
+Installed-Size: 11735040
+Filename: v2ray-geosite_2026.12.08-r1_all.ipk
+Size: 3855193
+SHA256sum: f5af92a2eb5391ae3ba7906237a6c225f850ed6271bd1782d8b9864c1d961ade
 Description:  Geosite List for V2Ray
 
 Package: vector
@@ -1383,39 +1383,39 @@ SHA256sum: 47e898dd26526501726b0f76f5c80a7dd9be861b939e4bfeac98bdba257dfb07
 Description:  A high-performance observability data pipeline.
 
 Package: zlib-dev
-Version: 1.3.1-r1
+Version: 1.3.2-r2
 Depends: libc, zlib
 Source: feeds/base/package/libs/zlib
 SourceName: zlib
 License: Zlib
-LicenseFiles: README
+LicenseFiles: LICENSE
 Section: devel
-SourceDateEpoch: 1706891189
-CPE-ID: cpe:/a:gnu:zlib
+SourceDateEpoch: 1796595521
+CPE-ID: cpe:/a:zlib:zlib
 Architecture: x86_64
-Installed-Size: 235520
-Filename: zlib-dev_1.3.1-r1_x86_64.ipk
-Size: 80545
-SHA256sum: 88b6961d9dc387be1ab935b93568d4d185782245dbf70346102a3633f70163e4
+Installed-Size: 245760
+Filename: zlib-dev_1.3.2-r2_x86_64.ipk
+Size: 84029
+SHA256sum: 10781d6b54cf0c34feaa1b1184adbaf77b1eaf293922c7413adcce7d0d0ecd37
 Description:  zlib is a lossless data-compression library.
  This package includes the development support files.
 
 Package: zlib
-Version: 1.3.1-r1
+Version: 1.3.2-r2
 Depends: libc
 Source: feeds/base/package/libs/zlib
 SourceName: zlib
 License: Zlib
-LicenseFiles: README
+LicenseFiles: LICENSE
 Section: libs
-SourceDateEpoch: 1706891189
+SourceDateEpoch: 1796595521
 URL: http://www.zlib.net/
-CPE-ID: cpe:/a:gnu:zlib
+CPE-ID: cpe:/a:zlib:zlib
 Architecture: x86_64
 Installed-Size: 92160
-Filename: zlib_1.3.1-r1_x86_64.ipk
-Size: 44055
-SHA256sum: e37b84681c6b7ab4521a88efa21aa97d832aaa9a4d7aa5d954bffc81d1a542ce
+Filename: zlib_1.3.2-r2_x86_64.ipk
+Size: 45276
+SHA256sum: b6c6f0e68d6a1a8be999086c8d6a4d635e73317dc1456e5514667db170aef764
 Description:  zlib is a lossless data-compression library.
  This package includes the shared library.
 
