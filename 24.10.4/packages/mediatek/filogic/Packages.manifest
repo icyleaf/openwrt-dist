@@ -216,7 +216,7 @@ Description:  Lua is a powerful light-weight programming language designed for e
  This package contains the Lua shared libraries, needed by other programs.
 
 Package: libmbedtls21
-Version: 3.6.7-r1
+Version: 3.6.8-r1
 Depends: libc
 Provides: libmbedtls
 Source: feeds/base/package/libs/mbedtls
@@ -224,15 +224,15 @@ SourceName: mbedtls
 License: GPL-2.0-or-later
 LicenseFiles: LICENSE
 Section: libs
-SourceDateEpoch: 1790922980
+SourceDateEpoch: 1796695786
 URL: https://www.trustedfirmware.org/projects/mbed-tls/
 ABIVersion: 21
 CPE-ID: cpe:/a:arm:mbed_tls
 Architecture: aarch64_cortex-a53
 Installed-Size: 860160
-Filename: libmbedtls21_3.6.7-r1_aarch64_cortex-a53.ipk
-Size: 330711
-SHA256sum: 0089f6e6d88869a3cdfc1c8004c823beccf3d20a42a6457febf379e33ce9dcae
+Filename: libmbedtls21_3.6.8-r1_aarch64_cortex-a53.ipk
+Size: 333120
+SHA256sum: fb8b0be7041add2ec32d279a511c784465e285c05914549d9c7a1eb0cc9bf4fb
 Description:  The aim of the mbedtls project is to provide a quality, open-source
  cryptographic library written in C and targeted at embedded systems.
  This package contains the mbedtls library.
@@ -801,21 +801,21 @@ SHA256sum: 24c8b71c98e9dd1a0a622d2ff525beae5eb5d2bcca224b343c2fac8fc25d07f0
 Description:  Translation for luci-app-vector - 简体中文 (Simplified Chinese)
 
 Package: mbedtls-util
-Version: 3.6.7-r1
+Version: 3.6.8-r1
 Depends: libc, libmbedtls21
 Source: feeds/base/package/libs/mbedtls
 SourceName: mbedtls
 License: GPL-2.0-or-later
 LicenseFiles: LICENSE
 Section: utils
-SourceDateEpoch: 1790922980
+SourceDateEpoch: 1796695786
 URL: https://www.trustedfirmware.org/projects/mbed-tls/
 CPE-ID: cpe:/a:arm:mbed_tls
 Architecture: aarch64_cortex-a53
 Installed-Size: 143360
-Filename: mbedtls-util_3.6.7-r1_aarch64_cortex-a53.ipk
-Size: 10079
-SHA256sum: 59354e0387b542d9069ced1ab5f1d3c8fc069b8f7db21394623df3ceb30a217b
+Filename: mbedtls-util_3.6.8-r1_aarch64_cortex-a53.ipk
+Size: 10080
+SHA256sum: c91dcdd3b4691881bf7c2119cd7d5ecf28ce46c2fe76ccb1d61fb4beddebcb41
 Description:  The aim of the mbedtls project is to provide a quality, open-source
  cryptographic library written in C and targeted at embedded systems.
  This package contains mbedtls helper programs for private key and
@@ -837,8 +837,8 @@ Maintainer: Joseph Mory <morytyann@gmail.com>
 Architecture: aarch64_cortex-a53
 Installed-Size: 57927680
 Filename: mihomo-alpha_2026.11.11_aarch64_cortex-a53.ipk
-Size: 20747316
-SHA256sum: 76adbfdefaea6e4c0938ae923d4ede6bf935a9015b488e9ce034ff0028df4f06
+Size: 20747344
+SHA256sum: 5106cc533d59b7040624ae7b7ef8df73bb36c88e748e07aabd1a02dfced9ea66
 Description:  A rule based proxy in Go.
 
 Package: mihomo-meta
@@ -857,8 +857,8 @@ Maintainer: Joseph Mory <morytyann@gmail.com>
 Architecture: aarch64_cortex-a53
 Installed-Size: 57927680
 Filename: mihomo-meta_1.19.34_aarch64_cortex-a53.ipk
-Size: 20747989
-SHA256sum: f50b4554fffc38040cd05c17d7706a8775d303e2c28174b32bd659f7aee7c423
+Size: 20747576
+SHA256sum: 3404cf6bcfc6dc5a322a780e9ac3fa7e49540a7620cd033aee193eec2f6f2f2d
 Description:  A rule based proxy in Go.
 
 Package: momo
@@ -1308,7 +1308,7 @@ SHA256sum: 8faefeb42590a6edf9166ace89ca4ec9d84586f76ef5b586f3caed55f6b8ae27
 Description:  V2ray geo/ip data unpack tools
 
 Package: v2ray-geoip
-Version: 2026.12.07-r1
+Version: 2026.12.08-r1
 Depends: libc
 Source: feeds/base/v2ray-geodata
 SourceName: v2ray-geodata
@@ -1320,13 +1320,13 @@ URL: https://www.v2fly.org
 Maintainer: sbwml <admin@cooluc.com>
 Architecture: all
 Installed-Size: 81920
-Filename: v2ray-geoip_2026.12.07-r1_all.ipk
-Size: 19451
-SHA256sum: 306fd0b8fe5269660b5ce4263f5b238c956b2aa1f303ecb23a7478de6280818e
+Filename: v2ray-geoip_2026.12.08-r1_all.ipk
+Size: 19447
+SHA256sum: 6195d0ce589c1cffdbd0f5c6838c58ba1f539bb7d2e7c39b54013a8b3a545a02
 Description:  GeoIP List for V2Ray
 
 Package: v2ray-geosite
-Version: 2026.12.07-r1
+Version: 2026.12.08-r1
 Depends: libc
 Source: feeds/base/v2ray-geodata
 SourceName: v2ray-geodata
@@ -1337,10 +1337,10 @@ SourceDateEpoch: 1737793858
 URL: https://www.v2fly.org
 Maintainer: sbwml <admin@cooluc.com>
 Architecture: all
-Installed-Size: 11694080
-Filename: v2ray-geosite_2026.12.07-r1_all.ipk
-Size: 3841898
-SHA256sum: c13df54e6d5efff17a47b05627ca0459b2c745ef833ec8d81ec4ac3d45585a8c
+Installed-Size: 11735040
+Filename: v2ray-geosite_2026.12.08-r1_all.ipk
+Size: 3855193
+SHA256sum: f5af92a2eb5391ae3ba7906237a6c225f850ed6271bd1782d8b9864c1d961ade
 Description:  Geosite List for V2Ray
 
 Package: vector
@@ -1361,39 +1361,39 @@ SHA256sum: a6a14edd46b906f400fa5ffb2e9f5905c40167dea72afe1052f9018eee7b8a1c
 Description:  A high-performance observability data pipeline.
 
 Package: zlib-dev
-Version: 1.3.1-r1
+Version: 1.3.2-r2
 Depends: libc, zlib
 Source: feeds/base/package/libs/zlib
 SourceName: zlib
 License: Zlib
-LicenseFiles: README
+LicenseFiles: LICENSE
 Section: devel
-SourceDateEpoch: 1706891189
-CPE-ID: cpe:/a:gnu:zlib
+SourceDateEpoch: 1796595521
+CPE-ID: cpe:/a:zlib:zlib
 Architecture: aarch64_cortex-a53
-Installed-Size: 235520
-Filename: zlib-dev_1.3.1-r1_aarch64_cortex-a53.ipk
-Size: 73671
-SHA256sum: f9ce514fa94f755d5df3c756c30f985de4877e3835cf2d9cbe5ba7f822131f97
+Installed-Size: 245760
+Filename: zlib-dev_1.3.2-r2_aarch64_cortex-a53.ipk
+Size: 76775
+SHA256sum: 3a38d93586c37f0094c3cf6d8d979c340054e905b59425df932faf1093ffd43e
 Description:  zlib is a lossless data-compression library.
  This package includes the development support files.
 
 Package: zlib
-Version: 1.3.1-r1
+Version: 1.3.2-r2
 Depends: libc
 Source: feeds/base/package/libs/zlib
 SourceName: zlib
 License: Zlib
-LicenseFiles: README
+LicenseFiles: LICENSE
 Section: libs
-SourceDateEpoch: 1706891189
+SourceDateEpoch: 1796595521
 URL: http://www.zlib.net/
-CPE-ID: cpe:/a:gnu:zlib
+CPE-ID: cpe:/a:zlib:zlib
 Architecture: aarch64_cortex-a53
 Installed-Size: 143360
-Filename: zlib_1.3.1-r1_aarch64_cortex-a53.ipk
-Size: 36500
-SHA256sum: 0af50c5a3c4a177a52dff492ef11bda63e744d1d888bada764ebfd34bf01dd24
+Filename: zlib_1.3.2-r2_aarch64_cortex-a53.ipk
+Size: 37663
+SHA256sum: dfd9fc06e2b2f1bb725caf42a485bff0dab2c6d771ef663f4ddc96d7f4d3d73c
 Description:  zlib is a lossless data-compression library.
  This package includes the shared library.
 
