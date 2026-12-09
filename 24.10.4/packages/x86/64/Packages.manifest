@@ -634,14 +634,14 @@ Depends: libc, luci-base, nikki
 Source: feeds/base/nikki/luci-app-nikki
 SourceName: luci-app-nikki
 Section: luci
-SourceDateEpoch: 1794444763
+SourceDateEpoch: 1796789344
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
-Installed-Size: 61440
+Installed-Size: 71680
 Filename: luci-app-nikki_1.26.2-r1_all.ipk
-Size: 10854
-SHA256sum: 9b994618db82a3ab336239d4121f71ed9845122131d72b10859286c6d13cabb7
+Size: 11074
+SHA256sum: b4c944efe0f62770b7bb7b77faeb66ed3ebd5658cea79caa883d3f1dcbf54b4f
 Description:  LuCI Support for nikki
 
 Package: luci-app-openclash
@@ -737,45 +737,45 @@ SHA256sum: fefb6e319721c6686270fcf9952218583140c5df92ac65e03c19ec213845b5ee
 Description:  Translation for luci-app-mosdns - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-nikki-ru
-Version: 26.316.03163~aaf46bf
+Version: 26.343.14944~12b061b
 Depends: libc, luci-app-nikki
 Source: feeds/base/nikki/luci-app-nikki
 SourceName: luci-app-nikki
 Section: luci
-SourceDateEpoch: 1794444763
+SourceDateEpoch: 1796789344
 Architecture: all
 Installed-Size: 20480
-Filename: luci-i18n-nikki-ru_26.316.03163~aaf46bf_all.ipk
-Size: 5743
-SHA256sum: 27fe27450e801898ca6b537fb0be24e9fc3113083c0061defe08ff40eeac4197
+Filename: luci-i18n-nikki-ru_26.343.14944~12b061b_all.ipk
+Size: 5753
+SHA256sum: 425450456be8476b826e200cac90b2933e24cead766a37d68d67ddbd665b4249
 Description:  Translation for luci-app-nikki - Русский (Russian)
 
 Package: luci-i18n-nikki-zh-cn
-Version: 26.316.03163~aaf46bf
+Version: 26.343.14944~12b061b
 Depends: libc, luci-app-nikki
 Source: feeds/base/nikki/luci-app-nikki
 SourceName: luci-app-nikki
 Section: luci
-SourceDateEpoch: 1794444763
+SourceDateEpoch: 1796789344
 Architecture: all
 Installed-Size: 20480
-Filename: luci-i18n-nikki-zh-cn_26.316.03163~aaf46bf_all.ipk
-Size: 5259
-SHA256sum: 79b0225c8575736977fc8e8639c4ba9b3250e457ec7001e44dd4b0c53791ba7b
+Filename: luci-i18n-nikki-zh-cn_26.343.14944~12b061b_all.ipk
+Size: 5263
+SHA256sum: 0cf42e9a2a1c8d121add7b42a85d80a79826cc7de58d41bde93bc5bca03541d5
 Description:  Translation for luci-app-nikki - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-nikki-zh-tw
-Version: 26.316.03163~aaf46bf
+Version: 26.343.14944~12b061b
 Depends: libc, luci-app-nikki
 Source: feeds/base/nikki/luci-app-nikki
 SourceName: luci-app-nikki
 Section: luci
-SourceDateEpoch: 1794444763
+SourceDateEpoch: 1796789344
 Architecture: all
 Installed-Size: 20480
-Filename: luci-i18n-nikki-zh-tw_26.316.03163~aaf46bf_all.ipk
-Size: 5282
-SHA256sum: ca45367dea27d707a396e46b15f12ecd6fb315158d685d37491b310a7124b002
+Filename: luci-i18n-nikki-zh-tw_26.343.14944~12b061b_all.ipk
+Size: 5286
+SHA256sum: 29fe3a273c942455d775468a2a856fec8ff59daa417bb01b971bdec0e51af0a1
 Description:  Translation for luci-app-nikki - 正體中文 (Traditional Chinese)
 
 Package: luci-i18n-tailscale-zh-cn
@@ -853,14 +853,14 @@ Source: feeds/base/nikki/mihomo-alpha
 SourceName: mihomo-alpha
 License: GPL3.0+
 Section: net
-SourceDateEpoch: 1794444763
+SourceDateEpoch: 1796789344
 URL: https://wiki.metacubex.one
 Maintainer: Joseph Mory <morytyann@gmail.com>
 Architecture: x86_64
 Installed-Size: 61030400
 Filename: mihomo-alpha_2026.11.11_x86_64.ipk
-Size: 22431788
-SHA256sum: 92d2dc3caf53bf5e319401237900b835641ab83ef0918d80971c1628a2a8ef70
+Size: 22436034
+SHA256sum: 13cd084abc8ba7bf8341230fbde82da37700b8d531595ec8d5163a1aa3000b07
 Description:  A rule based proxy in Go.
 
 Package: mihomo-meta
@@ -873,14 +873,14 @@ Source: feeds/base/nikki/mihomo-meta
 SourceName: mihomo-meta
 License: GPL3.0+
 Section: net
-SourceDateEpoch: 1794444763
+SourceDateEpoch: 1796789344
 URL: https://wiki.metacubex.one
 Maintainer: Joseph Mory <morytyann@gmail.com>
 Architecture: x86_64
 Installed-Size: 61030400
 Filename: mihomo-meta_1.19.34_x86_64.ipk
-Size: 22435948
-SHA256sum: 0744230758a0d0dcd47b384e6b94204e1a57c0e0382571c79415148f25019527
+Size: 22436359
+SHA256sum: 26e14699af268e768d9c251211e6a8394d47e4a49fe55f49214336764d05ea03
 Description:  A rule based proxy in Go.
 
 Package: momo
@@ -907,14 +907,14 @@ Source: feeds/base/nikki/nikki
 SourceName: nikki
 License: GPL3.0+
 Section: net
-SourceDateEpoch: 1794444763
+SourceDateEpoch: 1796789344
 URL: https://github.com/nikkinikki-org
 Maintainer: Joseph Mory <morytyann@gmail.com>
 Architecture: x86_64
 Installed-Size: 307200
 Filename: nikki_2026.10.10-r1_x86_64.ipk
-Size: 53238
-SHA256sum: 5db08d048f530def17fc0db4e14e1c93232cf69167215be5539e2daf35328a1e
+Size: 54034
+SHA256sum: 4ef8da702f48fecac9f9cbafb04a3117ff2e1c52a6946fb27c9c277fb70aa52f
 Description:  Transparent Proxy with Mihomo on OpenWrt.
 
 Package: openssl-util
@@ -1330,7 +1330,7 @@ SHA256sum: dd460b0b2197593ddb14e85ef047709af2accad61628aeddcf181cba13af6106
 Description:  V2ray geo/ip data unpack tools
 
 Package: v2ray-geoip
-Version: 2026.12.08-r1
+Version: 2026.12.09-r1
 Depends: libc
 Source: feeds/base/v2ray-geodata
 SourceName: v2ray-geodata
@@ -1342,13 +1342,13 @@ URL: https://www.v2fly.org
 Maintainer: sbwml <admin@cooluc.com>
 Architecture: all
 Installed-Size: 81920
-Filename: v2ray-geoip_2026.12.08-r1_all.ipk
-Size: 19447
-SHA256sum: 6195d0ce589c1cffdbd0f5c6838c58ba1f539bb7d2e7c39b54013a8b3a545a02
+Filename: v2ray-geoip_2026.12.09-r1_all.ipk
+Size: 19448
+SHA256sum: 19569a35d919240d492cd3e4a3a8d167667cbb68f48eb264e8cffd6d250b9a7c
 Description:  GeoIP List for V2Ray
 
 Package: v2ray-geosite
-Version: 2026.12.08-r1
+Version: 2026.12.09-r1
 Depends: libc
 Source: feeds/base/v2ray-geodata
 SourceName: v2ray-geodata
@@ -1359,10 +1359,10 @@ SourceDateEpoch: 1737793858
 URL: https://www.v2fly.org
 Maintainer: sbwml <admin@cooluc.com>
 Architecture: all
-Installed-Size: 11735040
-Filename: v2ray-geosite_2026.12.08-r1_all.ipk
-Size: 3855193
-SHA256sum: f5af92a2eb5391ae3ba7906237a6c225f850ed6271bd1782d8b9864c1d961ade
+Installed-Size: 11714560
+Filename: v2ray-geosite_2026.12.09-r1_all.ipk
+Size: 3844347
+SHA256sum: ba74fbe3f48037ad694bef6f9de909149c47f44f600a42a3a3fb3309514b4341
 Description:  Geosite List for V2Ray
 
 Package: vector
