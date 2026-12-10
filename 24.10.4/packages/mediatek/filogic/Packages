@@ -452,8 +452,8 @@ URL: https://github.com/openwrt/luci
 Architecture: all
 Installed-Size: 51200
 Filename: luci-app-momo_1.2.2-r1_all.ipk
-Size: 8275
-SHA256sum: c8575d2c60eca18e1a7f3a7e212fb7a6cdfc69580be0694d7a157db9ecbb3d64
+Size: 8515
+SHA256sum: 54d336312dcf3e4cd4a3bdb42e33f1521f08888977cd76b272ecabd767f6566f
 Description:  LuCI Support for momo
 
 Package: luci-app-mosdns
@@ -476,8 +476,8 @@ URL: https://github.com/openwrt/luci
 Architecture: all
 Installed-Size: 71680
 Filename: luci-app-nikki_1.26.2-r1_all.ipk
-Size: 11074
-SHA256sum: b4c944efe0f62770b7bb7b77faeb66ed3ebd5658cea79caa883d3f1dcbf54b4f
+Size: 11071
+SHA256sum: e25535715b8d5cfc17131066c10c18cc6b3a1146d2ae622f62a6b5a33bb694ee
 Description:  LuCI Support for nikki
 
 Package: luci-app-openclash
@@ -529,14 +529,14 @@ SHA256sum: 0d5dde3155d356c8b48f115d50a17d4c3141d9f54c94e958fbfa7e3a91590b43
 Description:  Translation for luci-app-log-viewer - Русский (Russian)
 
 Package: luci-i18n-momo-zh-cn
-Version: 26.287.34901~f177d79
+Version: 26.343.33577~201584d
 Depends: libc, luci-app-momo
 Section: luci
 Architecture: all
 Installed-Size: 20480
-Filename: luci-i18n-momo-zh-cn_26.287.34901~f177d79_all.ipk
-Size: 3554
-SHA256sum: e220f94c73a7530bdd4621031dada117785ee271176a5f0455bce216fa4c9e66
+Filename: luci-i18n-momo-zh-cn_26.343.33577~201584d_all.ipk
+Size: 3560
+SHA256sum: e8c2774fb18a15844c689af1df69830535f4a49064e28b95d2c9ec639ef6fbfa
 Description:  Translation for luci-app-momo - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-mosdns-zh-cn
@@ -550,37 +550,48 @@ Size: 5203
 SHA256sum: fefb6e319721c6686270fcf9952218583140c5df92ac65e03c19ec213845b5ee
 Description:  Translation for luci-app-mosdns - 简体中文 (Simplified Chinese)
 
-Package: luci-i18n-nikki-ru
-Version: 26.343.14944~12b061b
+Package: luci-i18n-nikki-es
+Version: 26.343.32500~9fa518b
 Depends: libc, luci-app-nikki
 Section: luci
 Architecture: all
 Installed-Size: 20480
-Filename: luci-i18n-nikki-ru_26.343.14944~12b061b_all.ipk
-Size: 5753
-SHA256sum: 425450456be8476b826e200cac90b2933e24cead766a37d68d67ddbd665b4249
+Filename: luci-i18n-nikki-es_26.343.32500~9fa518b_all.ipk
+Size: 5365
+SHA256sum: 590d7b3712f3a05ad94c9181e7a5ca7b5d405b9eef91cdbff109c7ecc034382a
+Description:  Translation for luci-app-nikki - Español (Spanish)
+
+Package: luci-i18n-nikki-ru
+Version: 26.343.32500~9fa518b
+Depends: libc, luci-app-nikki
+Section: luci
+Architecture: all
+Installed-Size: 20480
+Filename: luci-i18n-nikki-ru_26.343.32500~9fa518b_all.ipk
+Size: 5888
+SHA256sum: fccbcfb2b135eddf15576661ae5e093b241a0a179de66944bd704af93789ca8f
 Description:  Translation for luci-app-nikki - Русский (Russian)
 
 Package: luci-i18n-nikki-zh-cn
-Version: 26.343.14944~12b061b
+Version: 26.343.32500~9fa518b
 Depends: libc, luci-app-nikki
 Section: luci
 Architecture: all
 Installed-Size: 20480
-Filename: luci-i18n-nikki-zh-cn_26.343.14944~12b061b_all.ipk
-Size: 5263
-SHA256sum: 0cf42e9a2a1c8d121add7b42a85d80a79826cc7de58d41bde93bc5bca03541d5
+Filename: luci-i18n-nikki-zh-cn_26.343.32500~9fa518b_all.ipk
+Size: 5330
+SHA256sum: d834a3c00927331d01dba14fb472800b41bad40b6f37d79d2ac358b1863594fc
 Description:  Translation for luci-app-nikki - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-nikki-zh-tw
-Version: 26.343.14944~12b061b
+Version: 26.343.32500~9fa518b
 Depends: libc, luci-app-nikki
 Section: luci
 Architecture: all
 Installed-Size: 20480
-Filename: luci-i18n-nikki-zh-tw_26.343.14944~12b061b_all.ipk
-Size: 5286
-SHA256sum: 29fe3a273c942455d775468a2a856fec8ff59daa417bb01b971bdec0e51af0a1
+Filename: luci-i18n-nikki-zh-tw_26.343.32500~9fa518b_all.ipk
+Size: 5396
+SHA256sum: 4f80b7823c252e0ac59463a15961f5e9114cc1163bb00008df35e73a1a9dbf2a
 Description:  Translation for luci-app-nikki - 正體中文 (Traditional Chinese)
 
 Package: luci-i18n-tailscale-zh-cn
@@ -635,7 +646,7 @@ Description:  The aim of the mbedtls project is to provide a quality, open-sourc
  CSR generation (gen_key, cert_req)
 
 Package: mihomo-alpha
-Version: 2026.11.11
+Version: 2026.12.05
 Depends: libc, ca-bundle, ip-full, kmod-inet-diag, kmod-tun
 Conflicts: mihomo-meta
 Provides: mihomo
@@ -644,10 +655,10 @@ License: GPL3.0+
 Section: net
 URL: https://wiki.metacubex.one
 Architecture: aarch64_cortex-a53
-Installed-Size: 57927680
-Filename: mihomo-alpha_2026.11.11_aarch64_cortex-a53.ipk
-Size: 20747689
-SHA256sum: 66469dd4cec9b5a50ae34f489c6f631e6a8e4a2292c45c6b4269e5998fbcebc1
+Installed-Size: 57989120
+Filename: mihomo-alpha_2026.12.05_aarch64_cortex-a53.ipk
+Size: 20763167
+SHA256sum: a81692b2d2acd4cf6fa8f100c7b068a3eaf78b3e34348ef191df8cf64fe219ba
 Description:  A rule based proxy in Go.
 
 Package: mihomo-meta
@@ -662,8 +673,8 @@ URL: https://wiki.metacubex.one
 Architecture: aarch64_cortex-a53
 Installed-Size: 57927680
 Filename: mihomo-meta_1.19.34_aarch64_cortex-a53.ipk
-Size: 20748038
-SHA256sum: a6a4b3756113a0ec580cad1b45005c73ab0c982de7a2250e22bbc974c8f990d3
+Size: 20747511
+SHA256sum: d098bd0dd7a3f8e59e47581896ddb2db4f141ba30bf85024410fa4fd0c1feb02
 Description:  A rule based proxy in Go.
 
 Package: momo
@@ -675,8 +686,8 @@ URL: https://github.com/nikkinikki-org
 Architecture: aarch64_cortex-a53
 Installed-Size: 286720
 Filename: momo_2026.10.14-r1_aarch64_cortex-a53.ipk
-Size: 49815
-SHA256sum: b627f77bafe2d7a17475abd0a283a38fe09983294813529923936044add259a8
+Size: 50481
+SHA256sum: 1c735818856b4399cf814d6786acc46e3738f07dc186eaf03e703167dd23e727
 Description:  Transparent Proxy with sing-box on OpenWrt.
 
 Package: nikki
@@ -688,8 +699,8 @@ URL: https://github.com/nikkinikki-org
 Architecture: aarch64_cortex-a53
 Installed-Size: 307200
 Filename: nikki_2026.10.10-r1_aarch64_cortex-a53.ipk
-Size: 54038
-SHA256sum: 26a6797d2585d4b256d8c19a61350e5412ea5c294206c487a87996377af977a6
+Size: 53854
+SHA256sum: af13e0d81ca7fd91c4f3f419161e9f96ccb80783de50dcdcc5ec84b776f6e50d
 Description:  Transparent Proxy with Mihomo on OpenWrt.
 
 Package: openssl-util
@@ -1003,29 +1014,29 @@ SHA256sum: 8faefeb42590a6edf9166ace89ca4ec9d84586f76ef5b586f3caed55f6b8ae27
 Description:  V2ray geo/ip data unpack tools
 
 Package: v2ray-geoip
-Version: 2026.12.09-r1
+Version: 2026.12.10-r1
 Depends: libc
 License: CC-BY-SA-4.0
 Section: net
 URL: https://www.v2fly.org
 Architecture: all
 Installed-Size: 81920
-Filename: v2ray-geoip_2026.12.09-r1_all.ipk
-Size: 19448
-SHA256sum: 19569a35d919240d492cd3e4a3a8d167667cbb68f48eb264e8cffd6d250b9a7c
+Filename: v2ray-geoip_2026.12.10-r1_all.ipk
+Size: 19527
+SHA256sum: 97021d8841d0e431e87937bf14f607ec4cdab5795a7455a52b7717f5f448d450
 Description:  GeoIP List for V2Ray
 
 Package: v2ray-geosite
-Version: 2026.12.09-r1
+Version: 2026.12.10-r1
 Depends: libc
 License: GPL-3.0
 Section: net
 URL: https://www.v2fly.org
 Architecture: all
-Installed-Size: 11714560
-Filename: v2ray-geosite_2026.12.09-r1_all.ipk
-Size: 3844347
-SHA256sum: ba74fbe3f48037ad694bef6f9de909149c47f44f600a42a3a3fb3309514b4341
+Installed-Size: 11724800
+Filename: v2ray-geosite_2026.12.10-r1_all.ipk
+Size: 3849834
+SHA256sum: b63e5326fb5fd996066baedcb2fb74c739fbd6dd75c14a492af8046ad5efdd7e
 Description:  Geosite List for V2Ray
 
 Package: vector
