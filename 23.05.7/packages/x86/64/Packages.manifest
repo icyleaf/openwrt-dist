@@ -787,8 +787,8 @@ Maintainer: Joseph Mory <morytyann@gmail.com>
 Architecture: x86_64
 Installed-Size: 25370221
 Filename: mihomo-alpha_2026.12.12_x86_64.ipk
-Size: 25298352
-SHA256sum: e8684aa2a2053feee13c4fc136839aa27bef881033ae1884975addd769f78e88
+Size: 25298373
+SHA256sum: 43206efc041081d8fa065d22e1a10224363205c50a9e50b03f95f2fa6e6d8d2e
 Description:  A rule based proxy in Go.
 
 Package: mihomo-meta
@@ -806,8 +806,8 @@ Maintainer: Joseph Mory <morytyann@gmail.com>
 Architecture: x86_64
 Installed-Size: 25370212
 Filename: mihomo-meta_1.19.35_x86_64.ipk
-Size: 25297581
-SHA256sum: 21f27663e5345eaefa610ec9af4724101b627b2b05dcfd480d3a6f6376050827
+Size: 25297558
+SHA256sum: ee1f0d4703398a6c2e3a88da246a1a4645d5dd6cc3b94cdd55a2b46ff818c3de
 Description:  A rule based proxy in Go.
 
 Package: momo
@@ -1236,7 +1236,7 @@ SHA256sum: 3a3c4b0097b90ab52a739519a9b067b21f6516012898a565ba4a34878fd9730d
 Description:  V2ray geo/ip data unpack tools
 
 Package: v2ray-geoip
-Version: 2026.12.14-1
+Version: 2026.12.15-1
 Depends: libc
 Source: feeds/base/v2ray-geodata
 SourceName: v2ray-geoip
@@ -1247,13 +1247,13 @@ SourceDateEpoch: 1737793858
 Maintainer: sbwml <admin@cooluc.com>
 Architecture: all
 Installed-Size: 64584
-Filename: v2ray-geoip_2026.12.14-1_all.ipk
-Size: 62969
-SHA256sum: bfbad61e63290a00bdd86404bab3c031694a1c550128b753ac8ca9a83d05d055
+Filename: v2ray-geoip_2026.12.15-1_all.ipk
+Size: 62968
+SHA256sum: b51dbf14758cee7cd7687e54cef2b5e12e4adbd13e40fc15e9b652c008035038
 Description:  GeoIP List for V2Ray
 
 Package: v2ray-geosite
-Version: 2026.12.14-1
+Version: 2026.12.15-1
 Depends: libc
 Source: feeds/base/v2ray-geodata
 SourceName: v2ray-geosite
@@ -1263,10 +1263,10 @@ Section: net
 SourceDateEpoch: 1737793858
 Maintainer: sbwml <admin@cooluc.com>
 Architecture: all
-Installed-Size: 3862715
-Filename: v2ray-geosite_2026.12.14-1_all.ipk
-Size: 3863040
-SHA256sum: 1a44a608299c50ead50cb2c0f8eee90b4976da8ca2146491fa750c0ffb56a386
+Installed-Size: 3876475
+Filename: v2ray-geosite_2026.12.15-1_all.ipk
+Size: 3876576
+SHA256sum: 6d8352ac098c59f19c186c6572c4e9bd40f9466b4bf49b1812c25f2b09b844ee
 Description:  Geosite List for V2Ray
 
 Package: vector
