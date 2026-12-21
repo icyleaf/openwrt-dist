@@ -601,10 +601,10 @@ Alternatives: 300:/usr/bin/mihomo:/usr/libexec/mihomo
 License: GPL3.0+
 Section: net
 Architecture: x86_64
-Installed-Size: 25370226
+Installed-Size: 25370221
 Filename: mihomo-alpha_2026.12.12_x86_64.ipk
-Size: 25297387
-SHA256sum: f52fae1003384ce543ea17512b5596bffbef5bb963b516da324f2a5ef2f88395
+Size: 25298276
+SHA256sum: 9654ec2ddfd7aa969a9caae864d720d70a0e547f669b3f1e81833eb96c26a3a8
 Description:  A rule based proxy in Go.
 
 Package: mihomo-meta
@@ -616,10 +616,10 @@ Alternatives: 300:/usr/bin/mihomo:/usr/libexec/mihomo
 License: GPL3.0+
 Section: net
 Architecture: x86_64
-Installed-Size: 25370223
+Installed-Size: 25370212
 Filename: mihomo-meta_1.19.35_x86_64.ipk
-Size: 25297380
-SHA256sum: c3f36d4b12273d3bbf5958bdbc331889863dab7204c0e23f0998dbfdfa9ffe86
+Size: 25297450
+SHA256sum: 4c8874da54037d93a4e460352c2c3d3b41b05f0813b6e5b4d5db550c9cf724be
 Description:  A rule based proxy in Go.
 
 Package: momo
@@ -942,27 +942,27 @@ SHA256sum: 3a3c4b0097b90ab52a739519a9b067b21f6516012898a565ba4a34878fd9730d
 Description:  V2ray geo/ip data unpack tools
 
 Package: v2ray-geoip
-Version: 2026.12.20-1
+Version: 2026.12.21-1
 Depends: libc
 License: CC-BY-SA-4.0
 Section: net
 Architecture: all
 Installed-Size: 64587
-Filename: v2ray-geoip_2026.12.20-1_all.ipk
+Filename: v2ray-geoip_2026.12.21-1_all.ipk
 Size: 63046
-SHA256sum: 6a824742dcb6399a33c320f40f683ba8219942d7c45852e00ff939ccf356f9c6
+SHA256sum: d74b497728e87c757938d3ef7b96c74717a2fba8e621ed47bfad35415e918e18
 Description:  GeoIP List for V2Ray
 
 Package: v2ray-geosite
-Version: 2026.12.20-1
+Version: 2026.12.21-1
 Depends: libc
 License: GPL-3.0
 Section: net
 Architecture: all
-Installed-Size: 3858110
-Filename: v2ray-geosite_2026.12.20-1_all.ipk
-Size: 3858590
-SHA256sum: 434d937380883e54e7c59a91c93b962a4cfd4d7396e5a6052fd9c9130df9c327
+Installed-Size: 3862328
+Filename: v2ray-geosite_2026.12.21-1_all.ipk
+Size: 3862886
+SHA256sum: 49560b26a777178f7ba7c0436c24d649edc380a5cbd7e1d6c32854b2918b41b7
 Description:  Geosite List for V2Ray
 
 Package: vector
