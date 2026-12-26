@@ -674,8 +674,8 @@ URL: https://wiki.metacubex.one
 Architecture: x86_64
 Installed-Size: 61071360
 Filename: mihomo-alpha_2026.12.12_x86_64.ipk
-Size: 22453661
-SHA256sum: 0e0941b0806cab746b72d83335a405e3abe5b01fbf4e4fc5c88b895de6fb1c5f
+Size: 22453697
+SHA256sum: 62ba7ee157ae6e45b7d301dd1909123bb85ef452b182023b08dafadcacbb7cc8
 Description:  A rule based proxy in Go.
 
 Package: mihomo-meta
@@ -690,8 +690,8 @@ URL: https://wiki.metacubex.one
 Architecture: x86_64
 Installed-Size: 61071360
 Filename: mihomo-meta_1.19.35_x86_64.ipk
-Size: 22454034
-SHA256sum: 33eb3018f69fe605275d35c6dba512426b1b8ece02b01f29a7dcd3530e10ca20
+Size: 22453867
+SHA256sum: 29937bee3902bde1e68b694e906d549d4c56c171080ae159e0fa26c73c302716
 Description:  A rule based proxy in Go.
 
 Package: momo
@@ -1031,29 +1031,29 @@ SHA256sum: dd460b0b2197593ddb14e85ef047709af2accad61628aeddcf181cba13af6106
 Description:  V2ray geo/ip data unpack tools
 
 Package: v2ray-geoip
-Version: 2026.12.25-r1
+Version: 2026.12.26-r1
 Depends: libc
 License: CC-BY-SA-4.0
 Section: net
 URL: https://www.v2fly.org
 Architecture: all
 Installed-Size: 296960
-Filename: v2ray-geoip_2026.12.25-r1_all.ipk
+Filename: v2ray-geoip_2026.12.26-r1_all.ipk
 Size: 62886
-SHA256sum: 42e737009ec17ca49fbb8ddcaaac0489eb514840a528aa5345e690693dd2dd5f
+SHA256sum: bbd7566f18a8ea655a99484971caafcda64b5355a857d4d6ad3a65a070279f72
 Description:  GeoIP List for V2Ray
 
 Package: v2ray-geosite
-Version: 2026.12.25-r1
+Version: 2026.12.26-r1
 Depends: libc
 License: GPL-3.0
 Section: net
 URL: https://www.v2fly.org
 Architecture: all
-Installed-Size: 12656640
-Filename: v2ray-geosite_2026.12.25-r1_all.ipk
-Size: 4135955
-SHA256sum: c054c47381991a0c7a171f3c03c53eb12a4930f07f4cc563154a0c08ab3d08ae
+Installed-Size: 12646400
+Filename: v2ray-geosite_2026.12.26-r1_all.ipk
+Size: 4129807
+SHA256sum: 5649ffe5495834daaa92285058a5503cca951509b17f8962dea6efbfc4447daf
 Description:  Geosite List for V2Ray
 
 Package: vector
